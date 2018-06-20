@@ -8,9 +8,18 @@ Download SBT using
 ```
 git clone https://github.com/smangul1/rop.git
 ```
-# Install ROP from the base directory
+# Install SBT from the base directory
 
 ```
 cd seeing.beyond.target
 ./install.sh
 ```
+
+
+# Run SBT analysis with one command 
+
+```
+./sbt.sh input.bam output_dir
+```
+
+

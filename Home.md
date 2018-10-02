@@ -6,7 +6,7 @@ experiments.
 
 Download SBT using
 ```
-git clone https://github.com/smangul1/rop.git
+git clone git@github.com:smangul1/seeing.beyond.target.git
 ```
 # Install SBT from the base directory
 
